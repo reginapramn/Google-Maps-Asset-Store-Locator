@@ -1,0 +1,52 @@
+body {
+    background-size: cover;
+    background-image: url('background.png');
+}
+
+#centered {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    margin-bottom: 140px;
+    margin-right: 145px;
+}
+
+#text {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    align-self: flex-end;
+}
+
+#text a {
+    background-color: aliceblue;
+    width : 200px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #0F67B1;
+    font-size: 30px;
+}
+
+p {
+    font-weight: bold;
+    font-size: 60px;
+    text-align: right;
+    color: #FFFF;
+}
+
+.button {
+    width: 350px;
+    height: 80px;
+    background-color: #FFFF;
+    color: #0F67B1; 
+    /* border: 2px solid; */
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 15px;
+    border: none;
+}
